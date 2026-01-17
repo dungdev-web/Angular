@@ -1,0 +1,11 @@
+<div class="header">
+  <a routerLink="/users">Users</a>
+
+  <span style="flex: 1"></span>
+
+  <span *ngIf="auth.getUser()">
+    Hello, {{ auth.getUser().name }}
+  </span>
+
+  <button mat-button color="warn" (click)="logout()">Logout</button>
+</div>
